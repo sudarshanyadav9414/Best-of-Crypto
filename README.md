@@ -8100,3 +8100,7 @@ For more information on how to add or update projects, please read the [contribu
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+## Contributors 🌍
+
+- Lucky — Web3 explorer, crypto enthusiast, always supporting open-source & community projects.
+
