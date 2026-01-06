@@ -197,7 +197,7 @@ projects:
       the network through a proof-of-stake consensus protocol. It is said to be fast,
       low cost, and environmental friendly. Mainnet was launched in September 21, 2020.Since
       then, the..
-    category: None
+    category: "others"
     labels: ["avax"]
   - group: true
     group_id: doge
@@ -242,7 +242,7 @@ projects:
       has a current supply of 176,746.96135694. The last known price of Wrapped Bitcoin
       is 23,437.02175392 USD and is down -0.02 over the last 24 hours. It is currently
       trading on 865..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: link
@@ -355,7 +355,7 @@ projects:
       protocol that is fully decentralized, highly scalable, crypto token incentivized,
       and results in a solution which can serve as the live media layer in the decentralized
       development..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xno
@@ -459,7 +459,7 @@ projects:
       Unlock Protocol has a current supply of 1,000,497 with 0 in circulation. The last
       known price of Unlock Protocol is 15.36840396 USD and is up 10.92 over the last
       24 hours. It is..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: aleo
@@ -489,7 +489,7 @@ projects:
     name: PRV - Incognito
     homepage: https://github.com/incognitochain
     description: Incognito mode for your crypto.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ftm
@@ -545,7 +545,7 @@ projects:
       technology. Theta allows users to watch video content and get rewarded with tokens
       as they share their internet bandwidth and computing resources on a peer-to-peer
       (P2P) basis...
-    category: None
+    category: "others"
   - group: true
     group_id: egld
     name: EGLD - MultiversX
@@ -583,7 +583,7 @@ projects:
       economy. Officially launched in June 2019, it is the dominant blockchain platform
       in South Korea and is now undergoing global business expansion from its international
       base in..
-    category: None
+    category: "others"
   - group: true
     group_id: miota
     name: MIOTA - IOTA
@@ -620,7 +620,7 @@ projects:
       networkthat aims to befast, secure, and developer friendly. The idea for a new
       blockchain targetinggames and social networks was conceived after Ethereum faced
       large..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: btt
@@ -673,7 +673,7 @@ projects:
       (BCH) blockchain in 2018, which had in turn forked from the BTC blockchain a year
       earlier. The goal of Bitcoin SV is to fulfil the original vision of the Bitcoin
       protocol and design..
-    category: None
+    category: "others"
   - group: true
     group_id: crv
     name: CRV - Curve DAO Token
@@ -710,7 +710,7 @@ projects:
       what was once known as BCHA is now eCash. eCash is the natural continuation of
       the Bitcoin Cash project. Realizing the vision of the legendary Milton Friedman,
       eCash follows..
-    category: None
+    category: "others"
   - group: true
     group_id: celo
     name: CELO
@@ -719,7 +719,7 @@ projects:
       earn rewards through network participation. Celos stability mechanism and token
       economics are designed in such a way that demand for cGLD directly increases as
       demand for Celo..
-    category: None
+    category: "others"
   - group: true
     group_id: bat
     name: BAT - Basic Attention Token
@@ -728,7 +728,7 @@ projects:
       platform built on Ethereum platform. Basic Attention Token held an initial coin
       offering on May 31, 2017 for its eponymous ERC-20 utility token, raising approximately
       $35M USD..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: kda
@@ -805,7 +805,7 @@ projects:
     description: The worlds lightest blockchain, powered by participants. Mina is building
       a privacy-preserving gateway between the real world and crypto and the infrastructure
       for the secure, democratic future we all deserve.
-    category: None
+    category: "others"
   - group: true
     group_id: rdn
     name: RDN - Raiden Network Token
@@ -821,7 +821,7 @@ projects:
     name: GTC - Gitcoin
     homepage: https://github.com/gitcoinco
     description: Platform to fund builders looking for meaningful, open source work.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xin
@@ -831,7 +831,7 @@ projects:
       digital assets. As an innovative underlying operating system, Mixin Network provides
       the best solution for distributed cross-chain. The goal is to solve the scalability
       problem of..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: clny
@@ -841,7 +841,7 @@ projects:
       Token holders can use this token to take part in the decentralized governance
       of the project. Token holders can also use this token to purchase land upgrades
       and perform other..
-    category: None
+    category: "others"
     labels: ["one", "eth"]
   - group: true
     group_id: pokt
@@ -1008,7 +1008,7 @@ projects:
     description: Ankr is building the future of decentralized infrastructure and multi-chain
       solutions, servicing over 50 proof-of-stake chains with an industry leading global
       node delivery system and developer toolkit. Web3 Infrastructure, simplified.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: nxm
@@ -1035,7 +1035,7 @@ projects:
       naming system based on the Ethereum blockchain. ENSs job is to map human-readable
       names like alice.eth to machine-readable identifiers such as Ethereum addresses,
       other..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: audio
@@ -1044,7 +1044,7 @@ projects:
     description: Native platform token of the Audius streaming protocol. AUDIO is staked
       for security, feature access and governance and earned by artists, fans and node
       operators who drive Audius.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: zen
@@ -1101,7 +1101,7 @@ projects:
       secured by Bitcoins own hash power, decentralized consensus model, and censorship
       resistance. Backed by 2700 independent full nodes which participate in Syscoins
       decentralized..
-    category: None
+    category: "others"
   - group: true
     group_id: kava
     name: KAVA
@@ -1147,7 +1147,7 @@ projects:
       SKALE has a current supply of 5,447,166,667 with 4,178,186,004 in circulation.
       The last known price of SKALE is 0.0398503 USD and is up 3.17 over the last 24
       hours. It is..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: anc
@@ -1280,7 +1280,7 @@ projects:
       is made up of the combined power of users machines from personal PCs to entire
       datacenters. Golem is able to compute almost any tasks from CGI rendering through
       machine learning..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: nu
@@ -1306,7 +1306,7 @@ projects:
     name: CELR - Celer Network
     homepage: https://github.com/celer-network
     description: No description.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ant
@@ -1326,7 +1326,7 @@ projects:
       highly scalable, low-cost, and fully functional Layer 2 framework (Metis Rollup)
       to fully support the application and business migration from Web 2.0 to Web 3.0.
       Its..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: tribe
@@ -1343,7 +1343,7 @@ projects:
     description: Interoperable protocol that provides sovereign environments to facilitate
       the creation of next-gen financial products. Persistence is a Delegated Proof-of-Stake
       chain that runs on Tendermint PBFT consensus algorithm - Role of XPRT in the..
-    category: None
+    category: "others"
   - group: true
     group_id: kp3r
     name: KP3R - Keep3rV1
@@ -1372,7 +1372,7 @@ projects:
       OriginTrail has a current supply of 500,000,000 with 365,481,590.322617 in circulation.
       The last known price of OriginTrail is 0.24611973 USD and is up 2.82 over the
       last 24..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: htr
@@ -1419,7 +1419,7 @@ projects:
       up to a million transactions per second thanks to its unique dynamic sharding
       technology. The network was originally built off of the Durov brothers TON concept
       before..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: rsr
@@ -1458,7 +1458,7 @@ projects:
       Ethereum Virtual Machine blockchain specifically designed to support enterprise-grade
       applications in the energy sector. The Energy Web Chain is operated and governed
       by over 25..
-    category: None
+    category: "others"
   - group: true
     group_id: alcx
     name: ALCX - Alchemix
@@ -1492,7 +1492,7 @@ projects:
     homepage: https://github.com/ovrclk
     description: Worlds first decentralized cloud computing marketplace, and the DeCloud
       for DeFi.
-    category: None
+    category: "others"
   - group: true
     group_id: inj
     name: INJ - Injective Protocol
@@ -1540,7 +1540,7 @@ projects:
       layer 1 blockchain is fast, scalable, has low transaction costs and does no wasteful
       mining. Reef features next-gen blockchain technology, utilizing Nominated Proof
       of Stake,..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: med
@@ -1550,7 +1550,7 @@ projects:
       for patients, providers and researchers, built on blockchain technology. Our mission
       is to streamline medicine for patients, providers and researchers by redistributing
       value..
-    category: None
+    category: "others"
   - group: true
     group_id: mir
     name: MIR - Mirror Protocol
@@ -1607,7 +1607,7 @@ projects:
       Biconomy is on a mission to make the decentralized web accessible to everyone.
       We are the missing piece to crypto adoption for onboarding the next billion. Our
       APIs &..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cfx
@@ -1636,7 +1636,7 @@ projects:
       providing a decentralised innovation and trust infrastructure for fashion brands,
       start-ups and customers. It offers the foundation for new forms automated economic
       interactions..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: req
@@ -1646,7 +1646,7 @@ projects:
       2017, ensures the performance and stability of the Request Network. The Request
       Network itself is an Ethereum-based decentralized payment system where anyone
       can request a payment..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: lat
@@ -1674,7 +1674,7 @@ projects:
       a full-service NFT platform and launchpad. Origin has hosted and launched some
       of the largest primary sales in history, including a $11.7m sale by 3LAU which
       is the largest music..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: rmrk
@@ -1721,7 +1721,7 @@ projects:
     name: NKN
     homepage: https://github.com/nknorg
     description: NKN is building the largest blockchain for network sharing.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: rlc
@@ -1731,14 +1731,14 @@ projects:
       blockchain. iExec allows decentralized applications (dApps) an on-demand access
       to computing resources and technologies on iExec cloud. iExec has built a blockchain
       network..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: regen
     name: REGEN
     homepage: https://github.com/regen-network
     description: Token for the Regen Network Platform.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: erg
@@ -1757,7 +1757,7 @@ projects:
       Anyone who stakes their SOL tokens with Lido will be issued an on-chain representation
       of SOL staking position with Lido validators, called stSOL. This will allow Solana
       token..
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: mngo
@@ -1767,14 +1767,14 @@ projects:
       Mango has a current supply of 10,000,000,000 with 1,000,000,000 in circulation.
       The last known price of Mango is 0.01981842 USD and is down -1.45 over the last
       24 hours. It is..
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: ton
     name: TON - Toncoin
     homepage: https://github.com/ton-blockchain
     description: The next gen network to unite all blockchains and the existing Internet.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: kai
@@ -1794,7 +1794,7 @@ projects:
       and anonymous claims-based credentials in Web 3.0. KILTs mission is to return
       control over personal data to its owner, restoring privacy to the individual and
       enabling innovative..
-    category: None
+    category: "others"
     labels: ["dot"]
   - group: true
     group_id: fuse
@@ -1811,7 +1811,7 @@ projects:
       (P2P) network termed the Orchid Market. Customers connect to the Orchid Market
       and pay bandwidth sellers in order to form a proxy chain to a specific resource
       on the..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: coval
@@ -1921,7 +1921,7 @@ projects:
       value of AI is becoming clearer each day; however, theres a significant gap between
       the people developing AI tools (researchers and academics) and the businesses
       that want to..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: bzz
@@ -2003,7 +2003,7 @@ projects:
     homepage: https://github.com/DistributedCollective
     description: Non-custodial and permission-less smart contract based system for bitcoin
       lending, borrowing and margin trading.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xpr
@@ -2023,7 +2023,7 @@ projects:
       mobile application. Litentry Network is built on top of the Substrate framework
       with the objective of enabling DID aggregation, verification, and credit calculation.
       It aims to..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: etn
@@ -2081,7 +2081,7 @@ projects:
       Presearch Tokens for their usage, contribution to, and promotion of the platform.
       In a world where one company controls 77% of all searches, influencing trillions
       of dollars in..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: idex
@@ -2099,7 +2099,7 @@ projects:
     homepage: https://github.com/hermeznetwork
     description: Decentralized zk-rollup focused on scaling payments and token transfers
       on top of Ethereum.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: c20
@@ -2109,7 +2109,7 @@ projects:
       a current supply of 40,656,081.98016719 with 40,394,472.16339559 in circulation.
       The last known price of CRYPTO20 is 0.0245896 USD and is up 0.96 over the last
       24 hours. It is..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: lina
@@ -2152,7 +2152,7 @@ projects:
     description: Syntropy is transforming the public internet into a secure and user-centric
       internet through a unifying layer where encryption and optimized performance are
       built-in and automatically enabled for anything and everything connected to it.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: clv
@@ -2161,7 +2161,7 @@ projects:
     description: Substrate-based specialized Layer 1 chain that is EVM compatible and
       cross-chain interoperable. Infrastructure made ready for scaling dApps in the
       multi-chain universe.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: qkc
@@ -2171,7 +2171,7 @@ projects:
       of the goals of QuarkChain is to utilize sharding technology to deliver over 1
       million transactions per second (tps). Essentially, QuarkChain markets itself
       as a peer-to-peer..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: knc
@@ -2187,7 +2187,7 @@ projects:
     name: XMON
     homepage: https://github.com/0xmons
     description: NFT platform for summoning neural net generated pixel monsters.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cfg
@@ -2197,7 +2197,7 @@ projects:
       needed to run the platform without reliance on a single point of failure, including
       the centrifuge team or Company, and to accelerate its utility. To accomplish this,
       centrifuge..
-    category: None
+    category: "others"
   - group: true
     group_id: ncr
     name: NCR - Neos Credits
@@ -2233,7 +2233,7 @@ projects:
       IQ.wiki, the worlds largest cryptocurrency encyclopedia. IQ is a DeFi and governance
       token with stakers earning rewards. The token is managed by BrainDAO and backed
       by BrainDAOs..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: rep
@@ -2262,14 +2262,14 @@ projects:
       platform used by millions of users across more than 50 consumer applications and
       services, making Kin the most used cryptocurrency by mainstream consumers. Kin
       can be sent anywhere..
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: slim
     name: SLIM - Solanium
     homepage: https://github.com/solanium-io
     description: Launch Pad Project (On solana) Put them on LaunchPad Category.
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: quick
@@ -2310,7 +2310,7 @@ projects:
     homepage: https://github.com/irisnet
     description: Inter-chain Service Infrastructure and Protocol Technology Foundation
       for a Distributed Business Ecosystem.
-    category: None
+    category: "others"
   - group: true
     group_id: saito
     name: SAITO
@@ -2319,7 +2319,7 @@ projects:
       in your browser. The network pays ISPs instead of miners or stakers, allowing
       Web3 projects to self-fund infrastructure instead of passing costs to predatory
       monopolies like..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: farm
@@ -2364,7 +2364,7 @@ projects:
     description: Collective of decentralized and autonomous marketplaces and communities,
       also known as districts. These districts are built upon a decentralized and distributed
       open-source framework, the d0xINFRA network, which is powered by Ethereum smart..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: kmd
@@ -2398,7 +2398,7 @@ projects:
     name: CMDX - Comdex
     homepage: https://github.com/comdex-official
     description: Comdex - DeFi Infrastructure Layer for Cosmos.
-    category: None
+    category: "others"
   - group: true
     group_id: aergo
     name: AERGO
@@ -2446,7 +2446,7 @@ projects:
       It aims to create a DApp world that empowers people to utilise the gamified blockchain
       and cryptocurrency mechanism. Currently, there are five DApps on the platform
       with over..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: dvpn
@@ -2455,7 +2455,7 @@ projects:
     description: Secure and decentralized VPN for the blockchain age. A modern VPN backed
       by blockchain anonymity and security. Share & monetize your unused bandwidth and
       earn Sentinel tokens.
-    category: None
+    category: "others"
     labels: ["cosmos"]
   - group: true
     group_id: tpt
@@ -2464,7 +2464,7 @@ projects:
     description: TPT stands for TokenPocket Token. It is a utility token representing
       TP users and developers right to enjoy functionalities provided by the TokenPocket
       ecosystem. It is also a vital link connecting the wallet, users and project developers.
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: cocos
@@ -2474,7 +2474,7 @@ projects:
       with decentralization technology and MetaFi. We currently develop various infrastructures
       for NFT, GameFi, IGO and more. Our mission is to become the full-stack toolbox
       to help..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: mft
@@ -2483,7 +2483,7 @@ projects:
     description: Platform for decentralized applications. Resistant to censorship, surveillance,
       and disruption, the Mainframe network enables any application to send data, store
       files, manage payments, run tasks, and more. With the exception of a catastrophic..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cos
@@ -2493,7 +2493,7 @@ projects:
       blockchain incubator of worlds largest exchange, https://labs.binance.com), DHVC
       and various class-leading funds. Contentos TestNet was launched and its real-time
       network status..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: kar
@@ -2503,7 +2503,7 @@ projects:
       is a scalable, EVM-compatible network optimized for DeFi. The platform offers
       a suite of financial applications including: a trustless staking derivative (liquid
       KSM), a multi-..'
-    category: None
+    category: "others"
   - group: true
     group_id: trb
     name: TRB - Tellor
@@ -2519,7 +2519,7 @@ projects:
     name: POSI - Position Token
     homepage: https://github.com/PositionExchange
     description: The Next-Gen Decentralized Futures Trading Protocol.
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: torn
@@ -2556,7 +2556,7 @@ projects:
     description: Based on ZK-Rollups technology, L2 Labs has launched ZKSpace, a full-featured
       protocol of Layer-2, including DEX, payment, and NFT function, and it transfers
       all tokens (including protocols ERC20 and ERC721) onto Layer-2 using ZK-Rollups..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: adx
@@ -2565,7 +2565,7 @@ projects:
     description: Ambire AdEx (ADX), previously known as AdEx Network, developing a new-generation
       solution for digital advertising and a DeFi-focused crypto wallet. After a successful
       crowdfunding campaign in 2017, Ambire was the first startup to release an open-..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: core
@@ -2575,7 +2575,7 @@ projects:
       strategies autonomously with a completely decentralized approach. In existing
       autonomous strategy-executing platforms a team or single developer is solely responsible
       for..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: koin
@@ -2585,7 +2585,7 @@ projects:
       scalable, general purpose blockchain capable of rapid evolution. It is currently
       a PoW mineable ERC-20 that will determine the initial token supply of the Koinos
       mainnet at..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: dock
@@ -2612,7 +2612,7 @@ projects:
       with 453,425,970.66 in circulation. The last known price of Phala Network is 0.16336838
       USD and is up 2.04 over the last 24 hours. It is currently trading on 64 active
       market(s)..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: sdn
@@ -2631,7 +2631,7 @@ projects:
       affordable arbitration for virtually everything. Kleros uses blockchain and crowdsourced
       specialists to adjudicate disputes in a fast, secure and affordable way. Kleros
       connects..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: psp
@@ -2657,7 +2657,7 @@ projects:
     description: Decentralized usability layer for the entire blockchain ecosystem that
       is integrated into existing crypto products such as wallets, exchanges and crypto
       payment processors.
-    category: None
+    category: "others"
   - group: true
     group_id: loomold
     name: LOOMOLD - Loom Network (OLD)
@@ -2692,7 +2692,7 @@ projects:
     homepage: https://github.com/gridplus
     description: Grid+ leverages the Ethereum blockchain to give consumers direct access
       to wholesale energy markets, responding intelligently to changes in energy prices.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ela
@@ -2719,7 +2719,7 @@ projects:
     name: SBR - Saber
     homepage: https://github.com/saber-hq
     description: Cross-chain stablecoin exchange on Solana.
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: nuls
@@ -2758,7 +2758,7 @@ projects:
       contracts, decentralized governance, and a self-funding treasury. Energi was founded
       by Tommy World Power, who imagined a better, sustainable cryptocurrency that had
       the..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: btm
@@ -2775,7 +2775,7 @@ projects:
     homepage: https://github.com/reflexer-labs
     description: Flux provides smart contracts and applications with easy access to
       economically guaranteed data sources on-chain.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: jet
@@ -2849,7 +2849,7 @@ projects:
       created in 2014. Designed for everyday use, Groestlcoin features an average block
       time of one minute, as opposed to Bitcoins ten. As a consequence, it has a maximum
       total supply..
-    category: None
+    category: "others"
   - group: true
     group_id: vite
     name: VITE
@@ -2894,7 +2894,7 @@ projects:
     homepage: https://github.com/alchemistcoin
     description: S one and only purpose is to find the philosophers stone and use it
       to explore the galaxy.
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: nxs
@@ -2904,7 +2904,7 @@ projects:
       by innovative and responsible values, expansive technology, and the fundamental
       quality of connection being ubiquitous, free, and available to everyone. Nexus
       has been mined into..
-    category: None
+    category: "others"
   - group: true
     group_id: inst
     name: INST - Instadapp
@@ -2922,7 +2922,7 @@ projects:
       NFT publishing platform. VIVID allows anyone to create, manage, and sell multimedia
       NFTs, enabling new use cases and business models, and evolving NFTs into complete
       media..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: pond
@@ -2939,7 +2939,7 @@ projects:
       were to smartphones when they took off a decade ago. Theres a blockchain for everything
       - from cloud storage (Siacoin) to identity verification (Civic). But the original
       point of..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: edg
@@ -2957,7 +2957,7 @@ projects:
     description: E-Money stablecoins are a further stage in the development of collateralized
       stablecoins, but with some great advantages of their own which truly set them
       apart. Firstly, e-Money stablecoins are not prone to the many drawbacks and inherent..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xhv
@@ -3089,7 +3089,7 @@ projects:
       role in shaping us, then the truth is that memory is by its very nature a partial
       thing, and only media such as images, sound and texts enable us to keep and remember
       our..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: pkf
@@ -3099,7 +3099,7 @@ projects:
       DeFi dapps for the Polkadot ecosystem. It includes: A blockchain which is built
       on Substrate, is EVM-compatible, and supports several UX-enabling features for
       dApps. The blockchain..'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: vrsc
@@ -3108,7 +3108,7 @@ projects:
     description: Verus Coin aims to be the worlds most advanced technology, zero knowledge
       privacy-enabling blockchain, Verus Coin brings Sapling performance and zero knowledge
       features to an intelligent system with a completely unique, combined proof of..
-    category: None
+    category: "others"
   - group: true
     group_id: vsp
     name: VSP - Vesper Finance
@@ -3136,7 +3136,7 @@ projects:
     description: Native protocol token of Numbers Protocol. Numbers Protocol is building
       a Decentralized Photo Network for Web 3.0 For creating community, value, and trust
       in digital media.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: sero
@@ -3162,7 +3162,7 @@ projects:
       for decentralized finance applications and protocols for both scaling and usability
       purposes. Part of our mission is helping scale the Ethereum ecosystem, which is
       where the..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cvp
@@ -3181,7 +3181,7 @@ projects:
     description: A decentralized user-controlled layer 1 blockchain database maintained
       by a DAO. On top of layer 1 will be built an ecosystem of DApps from social networking,
       gaming, financial (DeFi), and even a crypto clearing house with yield generating..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xyz
@@ -3191,7 +3191,7 @@ projects:
       the foundation for Universe Protocol. Universe protocol is a social media NFT
       platform that includes minting, marketplaces, social tools, NFT tools, and auctions.
       xyzDAO empowers..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: nim
@@ -3201,7 +3201,7 @@ projects:
       without compromising decentralization. Nimiq is the only blockchain where users
       always participate directly by default. In comparison to the likes of Bitcoin
       and Ethereum where the..
-    category: None
+    category: "others"
   - group: true
     group_id: like
     name: LIKE - LikeCoin
@@ -3210,7 +3210,7 @@ projects:
       authenticity, and provenance. It works as a repository for immutable digital content
       metadata. Content creators can record the data and guarantee its integrity using
       LikeCoins..
-    category: None
+    category: "others"
     labels: ["cosmos"]
   - group: true
     group_id: wicc
@@ -3237,7 +3237,7 @@ projects:
       supply of 508,554. The last known price of Muse is 6.59133971 USD and is down
       -3.46 over the last 24 hours. It is currently trading on 11 active market(s) with
       $590,444.50..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: pivx
@@ -3274,7 +3274,7 @@ projects:
       over their own digital identity, empowering them to discover additional privacy
       and freedom. SelfKey is a self-sovereign identity system that is based on the
       blockchain and can..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: oxen
@@ -3346,14 +3346,14 @@ projects:
       and over-collateralized stablecoin protocol designed to issue in a capital-efficient
       way stablecoins pegged to multiple assets, starting with a Euro stablecoin. The
       ANGLE..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: get
     name: GET - GET Protocol
     homepage: https://github.com/getprotocol
     description: The future of ticketing.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: bpay
@@ -3427,7 +3427,7 @@ projects:
       Polkadex has a current supply of 8,360,000. The last known price of Polkadex is
       1.36025152 USD and is up 3.07 over the last 24 hours. It is currently trading
       on 13 active..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ban
@@ -3457,7 +3457,7 @@ projects:
       of traditional blockchains -- scalability, decentralization and efficiency. The
       technology being developed will use compute and state sharding to accommodate
       billions of daily..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: drgn
@@ -3467,7 +3467,7 @@ projects:
       a current supply of 433,494,437 with 370,772,651.3625188 in circulation. The last
       known price of Dragonchain is 0.01355527 USD and is down -0.17 over the last 24
       hours. It is..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: wit
@@ -3477,7 +3477,7 @@ projects:
       by giving them access to all sorts of valuable data sets, and by attesting and
       delivering that information securely thanks to its strong cryptoeconomic guarantees.
       Witnet..
-    category: None
+    category: "others"
   - group: true
     group_id: gel
     name: GEL - Gelato
@@ -3486,7 +3486,7 @@ projects:
       current supply of 420,690,000 with 66,206,963.23096252 in circulation. The last
       known price of Gelato is 0.21872794 USD and is up 4.87 over the last 24 hours.
       It is currently..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: zano
@@ -3504,7 +3504,7 @@ projects:
       usable and scalable for the mass market, creating a decentralized software ecosystem
       that can challenge todays digital superpowers. Cardstack Token (CARD) is a utility
       token..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: lbc
@@ -3558,7 +3558,7 @@ projects:
       Minds has a current supply of 0. The last known price of Minds is 0.11565316 USD
       and is up 1.67 over the last 24 hours. It is currently trading on 4 active market(s)
       with..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: paper
@@ -3578,7 +3578,7 @@ projects:
       network. It is a community-driven project. Our community compounds rewards, suggests
       new strategies, proposes key configuration updates and contributes to development.
       Yield Yak..
-    category: None
+    category: "others"
     labels: ["avax"]
   - group: true
     group_id: dip
@@ -3598,7 +3598,7 @@ projects:
       the on-chain transactions and cross-chain services. RING can be staked for staking
       rewards and obtaining voting power to participate in the governance. Darwinia
       Network is a..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: nav
@@ -3636,7 +3636,7 @@ projects:
       in corporate payment sector for the past 30 years. As a subsidiary of such well
       credited company, Metafinance has decided to enter blockchain market in a way
       of introducing..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: san
@@ -3645,7 +3645,7 @@ projects:
     description: Todays crypto-markets are driven by crowd sentiment. Hype and fear
       dominate the price action. Santiment delivers clarity, with market sentiment content
       and datafeeds that cant be found anywhere else.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: part
@@ -3664,7 +3664,7 @@ projects:
       life of their own and the demand for data privacy is increasing. What if brands
       could propose a modern way of owning their creations? What if, thanks to technology,
       we could augment..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ubi
@@ -3674,7 +3674,7 @@ projects:
       an anti-Sybil attack tool designed by Kleros. The UBI token will be streamed directly
       to an Ethereum address as long as it gets verified as a human in the Proof of
       Humanity..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: foam
@@ -3702,7 +3702,7 @@ projects:
       for stocks and crypto based on Hybrid Intelligence, which combines data from thousands
       of users and AI. Resulting indicators are available on Bloomberg terminals and
       in strategies..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cws
@@ -3732,7 +3732,7 @@ projects:
       Finance solutions for projects in multiple industries. Abyss (ABYSS) is the ERC20
       token native to the Abyss.Finance ecosystem. Within the Abyss.Finance Ecosystem,
       Abyss is currently..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ube
@@ -3793,7 +3793,7 @@ projects:
     description: Launched on 02/03/2022 by a team based in the United States, Mystery
       is a community token that rewards its holders with massive draws while making
       its token deflationary by burning tokens used to purchase tickets to the draw.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: haus
@@ -3802,7 +3802,7 @@ projects:
     description: This HAUS doesnt build itself It takes a community, and HausDAO is
       the community of contributors working together directly to design, build, and
       communicate the actual product.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: sny
@@ -3839,7 +3839,7 @@ projects:
     description: Community Token from JulSwap which allows you to participate in special
       events on JulSwap. JulD is built to introduce crypto to all people worldwide and
       to build one of the biggest crypto communities.
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: nvt
@@ -3848,7 +3848,7 @@ projects:
     description: Decentralized digital asset service network based on the NULS micro-services
       framework, which uses the NULS ChainBox to develop a blockchain cross-chain interaction
       protocol. The aim is to break the isolated blockchain value and establish a cross-..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: inxt
@@ -3868,7 +3868,7 @@ projects:
       with 126,230,909.83195317 in circulation. The last known price of Stakenet is
       0.00660759 USD and is up 0.00 over the last 24 hours. More information can be
       found..
-    category: None
+    category: "others"
   - group: true
     group_id: wgr
     name: WGR - Wagerr
@@ -3876,7 +3876,7 @@ projects:
     description: Wagerr uses distributed blockchain technology to execute betting contracts.
       It escrows stakes, verifies results, and pays out winners. By eliminating central
       authorities, Wagerr solves the most pernicious problems in the industry. Reducing..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: fevr
@@ -3886,7 +3886,7 @@ projects:
       fantasy leagues game that currently has over 2 Million downloads on iOS and Android.
       With the fantasy leagues concept proven, RealFevr is now working towards being
       one of the NFT..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: etp
@@ -3931,7 +3931,7 @@ projects:
     homepage: https://github.com/dappradar
     description: The Worlds Dapp Store - tracking and ranking all decentralized applications,
       across all protocols and verticals.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: fct
@@ -3941,7 +3941,7 @@ projects:
       FirmaChain seeks to resolve all the social and legal issues (contracts, notarial,
       etc.) with written contracts through the use of electronic contracts based on
       FirmaChains..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: qrl
@@ -3960,7 +3960,7 @@ projects:
       locking in liquidity by turning SOL into mSOL - tokenized version of staked SOL.
       This way you can both secure the network by staking SOL, and use your mSOL as
       the ultimate..
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: opium
@@ -3988,7 +3988,7 @@ projects:
       at fixed rates and fixed terms. With variable rate lending, DeFi can only serve
       a small segment of the crypto lending market because variable interest rates dont
       provide the..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: snm
@@ -4005,7 +4005,7 @@ projects:
     name: IOV - Starname
     homepage: https://github.com/iov-one
     description: 'Starname: Reserve your crypto *name.'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: epk
@@ -4015,7 +4015,7 @@ projects:
       technology to expand the horizons of todays AI technology, tapping on the decentralized
       storage technology which originated from Filecoin, uniquely designed Token Economy
       which..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: media
@@ -4025,7 +4025,7 @@ projects:
       for a self-governed and open source solution where everyone can participate. Media
       Network creates a distributed bandwidth market that enables service providers
       such as media..
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: dyp
@@ -4045,7 +4045,7 @@ projects:
       off-chain data in a fast, robust and secure way. The core of Razor Network is
       a set of smart contracts that can run on any Ethereum compatible blockchain. Razor
       network is..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ubq
@@ -4064,7 +4064,7 @@ projects:
     description: A fast proof-of-stake protocol for inter-blockchain swaps, allowing
       DeFi users to easily move assets between blockchains without the need for a trusted
       party.
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: pickle
@@ -4092,7 +4092,7 @@ projects:
       use such as business payments. SmartCash has a unique decentralized governance
       system and technologies such as SmartNodes, InstantPay locked transactions in
       about a second, send by..
-    category: None
+    category: "others"
   - group: true
     group_id: scc
     name: SCC - StakeCubeCoin
@@ -4110,14 +4110,14 @@ projects:
       The QLC Chain and supporting ecosystem will enable any individual, business or
       organization to leverage their network resources to instantly become a service
       provider..
-    category: None
+    category: "others"
   - group: true
     group_id: ones
     name: ONES - OneSwap DAO Token
     homepage: https://github.com/oneswap
     description: A fully decentralized exchange protocol on Smart Contract, with permission-free
       token listing and automated market making, support limit order.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: amlt
@@ -4127,7 +4127,7 @@ projects:
       is the first dedicated token that will ensure transparency and democratization
       of the financial system by allowing market participants to help determine the
       potential risk of others.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: tnt
@@ -4137,7 +4137,7 @@ projects:
       operates at massive scale. Businesses safeguard and notarize important documents
       such as property titles and contracts to ensure anyone can prove their veracity.
       Surprisingly,..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: swise
@@ -4147,7 +4147,7 @@ projects:
       staking rewards as sETH2 (deposit token) and rETH2 (reward token). All tokens
       are mapped 1:1 to ETH in the Pool and can be used as a representation of staked
       Ether in the DeFi..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: giv
@@ -4157,21 +4157,21 @@ projects:
       technology. Our intention is to support and reward the funding of public goods
       by creating open, transparent and free access to the revolutionary funding opportunities
       available..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ablock
     name: ABLOCK - ANY Blocknet
     homepage: https://github.com/BlocknetDX
     description: No description.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: zwap
     name: ZWAP - ZilSwap
     homepage: https://github.com/Switcheo
     description: The DeFi hub of Zilliqa.
-    category: None
+    category: "others"
   - group: true
     group_id: idna
     name: IDNA - Idena
@@ -4180,7 +4180,7 @@ projects:
       identifiable information. Idena proves the humanness and uniqueness of its participants
       by running an AI-resistant test at the same time for everyone around the globe.
       The Idena..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: dough
@@ -4261,7 +4261,7 @@ projects:
       computing platform and operating system that combines artificial intelligence
       (AI) and blockchain. MATRIX was created to make blockchains faster, more flexible,
       more secure, and..
-    category: None
+    category: "others"
   - group: true
     group_id: cmt
     name: CMT - CyberMiles
@@ -4270,7 +4270,7 @@ projects:
       Its a project from 5miles, a leading e-commerce company and app in the United
       States. With CyberMiles, 5miles hopes to create the protocols and a library of
       smart..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xpm
@@ -4279,7 +4279,7 @@ projects:
     description: Rather interesting digital currency. It was developed by Sunny King,
       one of the same developers that created PPCoin and invented Proof-of-stake. Primecoin
       does not follow the same rules as the other currencies, and has a built in mathematical..
-    category: None
+    category: "others"
   - group: true
     group_id: html
     name: HTML - HTMLCOIN
@@ -4288,7 +4288,7 @@ projects:
       environment describes itself as a decentralized Proof-of-Work/Proof-of-Stake hybrid
       blockchain with fast and secure transactions. While it uses the hashing function
       and the..
-    category: None
+    category: "others"
   - group: true
     group_id: imx
     name: IMX - Immutable X
@@ -4322,7 +4322,7 @@ projects:
       and is a part of the SIRIN Labs ecosystem. Sirin Labs has been developing the
       first blockchain smartphone, and every product of this company is committed to
       using their own..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: node
@@ -4332,7 +4332,7 @@ projects:
       will carry on its mission to keep the web decentralized, uncensored and resilient.
       Active DAO members will have the opportunity to vote on DAppNodes future projects
       and on how..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: etho
@@ -4349,7 +4349,7 @@ projects:
       providing blockchain developers a one-stop solution to deploy smart contracts
       and store data simultaneously. Meanwhile, Genaro provides everyone with a trustworthy
       internet and..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: grc
@@ -4359,7 +4359,7 @@ projects:
       with 422,559,582.0817396 in circulation. The last known price of Gridcoin is 0.0094117
       USD and is down -0.20 over the last 24 hours. It is currently trading on 4 active
       market(s)..
-    category: None
+    category: "others"
   - group: true
     group_id: hpb
     name: HPB - High Performance Blockchain
@@ -4377,7 +4377,7 @@ projects:
       clicks. Creating an OSS token allows projects to access sustainable funding, create
       underlying economic models for their project, and distribute incentives at scale.
       For the first..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: aur
@@ -4394,7 +4394,7 @@ projects:
     name: EFX - Effect Network
     homepage: https://github.com/effectai
     description: The first Blockchain-based framework for the Future-of-Work.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ccx
@@ -4410,7 +4410,7 @@ projects:
       (IoT). CPChain intends to build a fundamental data platform for IoT system in
       combination with distributed storage, encryption computation and blockchain technologies,
       providing..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: neu
@@ -4420,7 +4420,7 @@ projects:
       capital and blockchain space. Any company in the world can launch Equity Token
       Offering (ETO) on the Neufund Platform and anyone can be an investor. NEU token
       entitles to economic..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: trtl
@@ -4445,7 +4445,7 @@ projects:
     name: MASQ
     homepage: https://github.com/MASQ-Project
     description: Complete open source ecosystem for internet freedom.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ndx
@@ -4465,7 +4465,7 @@ projects:
       the first and only technology in the world to allow any blockchain to inherit
       Bitcoins unprecedented thermodynamic Proof-of-Work security in an entirely Decentralized,
       Trustless,..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: emc
@@ -4475,7 +4475,7 @@ projects:
       and Namecoin. Other than being a cryptocurrency, it is also a platform for secure
       distributed blockchain business services. The EMC coin is used for accessing the
       blockchain-based..
-    category: None
+    category: "others"
   - group: true
     group_id: bis
     name: BIS - Bismuth
@@ -4484,7 +4484,7 @@ projects:
       primary application is currency, and its first application is mining. It comes
       with a set of DAPPs out-of-the-box. Bismuth is not based on the code of BTC or
       any of its derivates,..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: blk
@@ -4494,7 +4494,7 @@ projects:
       unique version of Proof of Stake. Wallet users can unlock wallet for staking only.
       BlackCoin features the following specifications: - Extremely secure: Among first
       with fix on SSL..'
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: ess
@@ -4503,7 +4503,7 @@ projects:
     description: New governance token in the Empty Set ecosystem. This token holds governance
       rights over the Empty Set protocol and will allow its holder to vote on and create
       proposals. This token will be created when the new version of the protocol launches...
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: dos
@@ -4512,7 +4512,7 @@ projects:
     description: DOS Network - A Decentralized Oracle Service supporting multiple heterogeneous
       blockchains. DOS Network brings real word data, event and computation power to
       smart contract in a secure, reliable, efficient and scalable way.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xcash
@@ -4529,7 +4529,7 @@ projects:
       ordeal, and many may certainly be on the lookout for a solution that handles this
       for them. Simple Token is that solution.Simple Token enables all types of businesses
       to..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ares
@@ -4537,7 +4537,7 @@ projects:
     homepage: https://github.com/aresprotocols
     description: On-chain-verified oracle protocol that provides secure and reliable
       data services for the Polkadot DeFi ecosystem.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: adm
@@ -4547,7 +4547,7 @@ projects:
       and even developers. It is possible due to a decentralized network infrastructure,
       fully open source and run by users. ADM is a utility-token supporting decentralized
       ADAMANT..
-    category: None
+    category: "others"
   - group: true
     group_id: omni
     name: OMNI
@@ -4582,7 +4582,7 @@ projects:
       Cannabis community, medicinal and recreational alike. The tagline for PotCoin
       goes as the following :- On every level of the Cannabis, Hemp and financial industries
       our users and..
-    category: None
+    category: "others"
     labels: ["matic"]
   - group: true
     group_id: wdgld
@@ -4646,7 +4646,7 @@ projects:
       transportation services in a decentralized market. DAV integrates into any autonomous
       vehicle (car, drone, ship), enabling those vehicles to discover, communicate,
       and..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: nftfy
@@ -4655,7 +4655,7 @@ projects:
     description: Decentralized Application that provides the fractionalization of Non-Fungible
       Tokens. It is the trustless way of sharing ownership of NFTs, allowing the connection
       to all the DeFi functionalities and bringing instant liquidity to the NFT ecosystem...
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: ddd
@@ -4665,7 +4665,7 @@ projects:
       platform for storage, verification, utilization, analysis, sharing and trading
       of real world data. Interactions within the Scry community are made through Scry.infos
       built-in..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xla
@@ -4690,7 +4690,7 @@ projects:
     description: OK is open-source; its design is public, nobody owns or controls OK
       and everyone can take part. Okcash is a decentralized and established hybrid cryptocurrency
       that started on Nov 24th 2014. OK was mined (PoW-Scrypt) and evolved to be stake-able..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: chai
@@ -4716,7 +4716,7 @@ projects:
       Chain (BSC): you get rewarded in BNB instead of tokens. The token contract employs
       a static rewards system of 15% of every transaction split in two: - 10% BNB is
       redistributed to..'
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: phr
@@ -4735,7 +4735,7 @@ projects:
       Yield Protocol has a current supply of 140,682,540.9899418 with 34,009,745 in
       circulation. The last known price of Yield Protocol is 0.00406702 USD and is down
       -1.90 over the..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: nbx
@@ -4745,7 +4745,7 @@ projects:
       80,571,489.35202833 with 79,578,045.54260752 in circulation. The last known price
       of Netbox Coin is 0.00120172 USD and is up 0.00 over the last 24 hours. More information
       can be..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: sake
@@ -4763,7 +4763,7 @@ projects:
       circulation. The last known price of Kulupu is 0.00188471 USD and is down -3.63
       over the last 24 hours. It is currently trading on 5 active market(s) with $0.00
       traded over the..
-    category: None
+    category: "others"
   - group: true
     group_id: evx
     name: EVX - Everex
@@ -4791,7 +4791,7 @@ projects:
       the first ICO serving 200 million users with the goal of creating a trustworthy
       economy without intermediaries. The AppCoins project was designed to foster innovation
       in technology...
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: yaxis
@@ -4809,7 +4809,7 @@ projects:
       tokens on the blockchain. These tokens are stored in cryptographic wallets and
       are owned by users. In addition to common functions for managing and transferring
       standard non-..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: mars
@@ -4819,7 +4819,7 @@ projects:
       token represents 1TH/s hashrate with pre-determined power ratio, mining rigs would
       be in Poolin Superhashrates custody during life cycle. While net profit on wBTC
       would be..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: daps
@@ -4838,7 +4838,7 @@ projects:
     description: The Red community is building the worlds first fullstack and blockchain
       language. RED tokens will drive the development of those technologies, and a blockchain-powered
       future. RED is a utility token, which can be used within the Red community.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: 2key
@@ -4848,7 +4848,7 @@ projects:
       Models into HTTP Links, enabling SmartLinks Platform: Social Sourcing - incentivising
       formation of ad-hoc social networks that allow customers, fans and supporters
       to be..'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: pht
@@ -4905,7 +4905,7 @@ projects:
       of mining. Qwertycoin has a current supply of 130,721,819,192.0019. The last known
       price of Qwertycoin is 0.000001 USD and is up 0.00 over the last 24 hours. More
       information can..
-    category: None
+    category: "others"
   - group: true
     group_id: dvd
     name: DVD - DAOventures
@@ -4921,7 +4921,7 @@ projects:
       a current supply of 3,000,000,000 with 1,719,946,327.0751143 in circulation. The
       last known price of ContentBox is 0.00022647 USD and is up 0.26 over the last
       24 hours. It is..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: hydro
@@ -4930,7 +4930,7 @@ projects:
     description: Hydro enables new and existing private systems to seamlessly integrate
       and leverage the immutable & transparent dynamics of a public blockchain to enhance
       application and document security, identity management, transactions, and artificial..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: bunny
@@ -4948,7 +4948,7 @@ projects:
       the process of mining. Pascal has a current supply of 39,044,850 with 39,002,350
       in circulation. The last known price of Pascal is 0.01111755 USD and is up 374.10
       over the..
-    category: None
+    category: "others"
   - group: true
     group_id: ut
     name: UT - Ulord
@@ -5021,7 +5021,7 @@ projects:
     description: Cryptocurrency . Scorum Coins has a current supply of 29,265,074.799.
       The last known price of Scorum Coins is 0.01665861 USD and is up 0.00 over the
       last 24 hours. More information can be found at https://scorum.com.
-    category: None
+    category: "others"
   - group: true
     group_id: upx
     name: UPX - uPlexa
@@ -5038,7 +5038,7 @@ projects:
       that cryptocurrencies face at the point of sale, including long wait times and
       high transaction costs. GRAFT Blockchain makes it easy for the merchant to start
       accepting..
-    category: None
+    category: "others"
   - group: true
     group_id: hodl
     name: HODL - HOdlcoin
@@ -5054,7 +5054,7 @@ projects:
       carefully selected and reviewed. We conduct Due Diligence of all traders. And
       no fund can withdraw assets from a clients account. The Rating System and Advisory
       Service can assist..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: max
@@ -5074,7 +5074,7 @@ projects:
       the process of mining. Ether Zero has a current supply of 228,469,282.9 with 186,439,870
       in circulation. The last known price of Ether Zero is 0.00096124 USD and is up
       0.00..
-    category: None
+    category: "others"
   - group: true
     group_id: hbn
     name: HBN - HoboNickels
@@ -5092,7 +5092,7 @@ projects:
     description: Digix makes it possible to buy gold in an efficient manner via cryptocurrency
       by providing investors with a tokenized version of gold so you dont have to physically
       own or store it. Digix has two cryptocurrencies, Digix Gold (DGX) and DigixDAO..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: btdx
@@ -5101,7 +5101,7 @@ projects:
     description: Cryptocurrency . Bitcloud has a current supply of 39,661,480.40650246.
       The last known price of Bitcloud is 0.0001998 USD and is up 0.00 over the last
       24 hours. More information can be found at https://bit-cloud.cc/.
-    category: None
+    category: "others"
   - group: true
     group_id: bkx
     name: BKX - BANKEX
@@ -5118,7 +5118,7 @@ projects:
     description: Build a community around a project, fund it, and program its spending.
       Light enough for a group of friends, powerful enough for a global network of anons.
       Powered by public smart contracts on Ethereum.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: bch
@@ -5152,7 +5152,7 @@ projects:
     description: Symbol is financial fabric for everyone. The spiritual successor to
       NEM, Symbol features a new consensus algorithm called PoS+, rule-based tokens
       (called mosaics), namespaces, multisignature accounts, and aggregate transactions.
-    category: None
+    category: "others"
   - group: true
     group_id: mob
     name: MOB - MobileCoin
@@ -5169,7 +5169,7 @@ projects:
     description: First decentralized talent network that connects skilled, vetted knowledge
       workers with the worlds most reputable brands. The community that relies on Braintrust
       to find work are the same people who own and build it, ensuring the network always..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: wncg
@@ -5178,7 +5178,7 @@ projects:
     description: Open source, decentralized RPG network powered by the community. As
       a fully decentralized game, there are no servers, and every player is a node with
       full access to the code and data of Nine Chronicles.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: rbtc
@@ -5188,7 +5188,7 @@ projects:
       that also rewards the Bitcoin miners via merge-mining, allowing them to actively
       participate in the Smart Contract revolution. RSK goal is to add value and functionality
       to the..
-    category: None
+    category: "others"
   - group: true
     group_id: vega
     name: VEGA - Vega Protocol
@@ -5196,7 +5196,7 @@ projects:
     description: Proof-of-stake blockchain, built on top of Tendermint, which makes
       it possible to trade derivatives on a decentralised network with comparable experience
       to centralised exchanges.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ata
@@ -5206,7 +5206,7 @@ projects:
       privacy services for dApps on Ethereum and Polkadot to achieve privacy, high assurance
       and frictionless computation. For more information about Automata, visit the website
       or..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: mwc
@@ -5222,7 +5222,7 @@ projects:
       consensus layer and forms the foundation of SSV.network a fully decentralized
       and robust ETH staking network. Using the network will be open and simple for
       anyone who wants..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: maro
@@ -5231,7 +5231,7 @@ projects:
     description: Maro provides an efficient easy-to-use platform for value exchange
       and secure financial service for global citizens. No more hurdles and restrictions,
       claim the rights you deserve from the palm of your hand.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: perl
@@ -5251,7 +5251,7 @@ projects:
       Similar to registering a .com or .io domain name, you register a .bit domain on
       the network. This domain is censorship-resistant and impervious to activity tracking.
       Governments..
-    category: None
+    category: "others"
   - group: true
     group_id: visr
     name: VISR - Visor
@@ -5286,7 +5286,7 @@ projects:
     description: Platform for creating and developing blockchain application ecosystems
       Makes it easy for you to create your own value network, it helps developers and
       entrepreneurs step into the Blockchain world.
-    category: None
+    category: "others"
   - group: true
     group_id: tau
     name: TAU - Lamden
@@ -5305,7 +5305,7 @@ projects:
       of China Bitshares community. yoyow intends to become the blockchain version of
       Facebook, Quora and Zhihu, it uses a new consensus algorithm PoF (proof of flow)
       to reward content..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: sft
@@ -5315,7 +5315,7 @@ projects:
       on and outside the Scorefam Platform. Our project is set up to innovate the way
       we use blockchain technology in gaming, by creating a bridge between the cryptosphere
       and the..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: tft
@@ -5345,7 +5345,7 @@ projects:
       zkSNARKs to enable transactional privacy by breaking the on-chain link between
       depositor and recipient addresses. It uses a smart contract that accepts coins/tokens
       deposits,..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: dapp
@@ -5364,7 +5364,7 @@ projects:
       Garlicoin formed on a few simple fundamentals - cheap and fast transactions, low
       barrier to entry and total focus on the community. These fundamentals have been
       put into..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xfc
@@ -5374,7 +5374,7 @@ projects:
       with the same monetary properties. XFC Coin is the registered crypto currency
       of FootballCoin, used for in-game transactions and for trading against other currencies.
       The first..
-    category: None
+    category: "others"
   - group: true
     group_id: dyn
     name: DYN - Dynamic
@@ -5383,7 +5383,7 @@ projects:
       DYAKON has a current supply of 10,000,000,000 with 0 in circulation. The last
       known price of DYAKON is 0.00022174 USD and is down -0.91 over the last 24 hours.
       It is currently..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: via
@@ -5393,7 +5393,7 @@ projects:
       and other cryptocurrencies, Viacoin is also an open-source project. Viacoin aims
       to be the cryptocurrency of future, by integrating many innovative key technologies
       such as..
-    category: None
+    category: "others"
   - group: true
     group_id: webd
     name: WEBD - WebDollar
@@ -5411,7 +5411,7 @@ projects:
       token $GST and the in-game token $GSC. $GSC has been developed with a purpose
       like a Game Soft-currency in Gunstar Metaverse. As a utility token, $GSC has many
       use cases in the..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: tup
@@ -5441,7 +5441,7 @@ projects:
       of information security professionals (White Hats). The platform endeavors to
       build, leveraging on Blockchain technologies and utilizing Blockchain-based token
       as a key..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: pgn
@@ -5451,7 +5451,7 @@ projects:
       prove the power & hashrate consistency of our new X16S (shuffle) algorithm. The
       community response to the X16S concept was strong and positive. Within hours,
       members had created..
-    category: None
+    category: "others"
   - group: true
     group_id: dfs
     name: DFS - DFSCoin
@@ -5460,7 +5460,7 @@ projects:
       of mining. DFSCoin has a current supply of 46,152,356.0678001 with 17,710,562.4778001
       in circulation. The last known price of DFSCoin is 0.07215256 USD and is up 0.00
       over the last..
-    category: None
+    category: "others"
   - group: true
     group_id: hyn
     name: HYN - Hyperion
@@ -5469,7 +5469,7 @@ projects:
       with 0 in circulation. The last known price of Hyperion is 0.19825779 USD and
       is up 0.15 over the last 24 hours. It is currently trading on 5 active market(s)
       with..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: qqq
@@ -5479,7 +5479,7 @@ projects:
       GCP, AWS Cloud Service. With IoT such as NAS, we achieve fog computing, its closer
       to users than the cloud, several times faster, cheaper, and effective use of idle
       resources. With..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: seal
@@ -5535,7 +5535,7 @@ projects:
       in the world. Its network features instantly settled & respendable transactions,
       51% attack immunity, optionally private transactions and the first decentralized
       blockchain..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: oct
@@ -5545,14 +5545,14 @@ projects:
       30,000,000 in circulation. The last known price of OracleChain is 0.00836574 USD
       and is up 1.98 over the last 24 hours. It is currently trading on 1 active market(s)
       with $0.00..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: lux
     name: LUX - LUXCoin
     homepage: https://github.com/lux-core
     description: Financial tools to grow your wealth - stake and earn compounding interest.
-    category: None
+    category: "others"
     labels: ["ftm"]
   - group: true
     group_id: fnd
@@ -5562,7 +5562,7 @@ projects:
       provides a platform for charities and startups to launch crowdfunding campaigns
       to raise funds. Using FND as the fundraising token, Rare FND is able to help crowdfunding
       campaigns..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: ntrn
@@ -5572,7 +5572,7 @@ projects:
       since 2015. Simply Stake or host a Masternode for a Steady, Passive ROI Neutron
       Coin is an open source wallet aimed at increasing a holders BTC Value over time
       with POS..
-    category: None
+    category: "others"
   - group: true
     group_id: bmh
     name: BMH - BlockMesh
@@ -5599,7 +5599,7 @@ projects:
       the process of mining. Vitae has a current supply of 24,072,502 with 19,471,178.434822
       in circulation. The last known price of Vitae is 0.35072258 USD and is down -12.04
       over..
-    category: None
+    category: "others"
   - group: true
     group_id: tkl
     name: TKL - Tokel
@@ -5614,7 +5614,7 @@ projects:
       cryptocurrency.The Proof of Work part of Novacoin is based on the Scrypt hashing
       algorithm. Proof of Stake contributes to the coins energy efficiency, as there
       is no need..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: rpd
@@ -5643,7 +5643,7 @@ projects:
       gateway into the NEAR ecosystem through its AMM DEX, which provides liquidity
       and swapping features. In addition, Ref utilizes the trustless Rainbow Bridge,
       which seamlessly bridges..
-    category: None
+    category: "others"
   - group: true
     group_id: king
     name: KING - CryptoBlades Kingdoms
@@ -5652,7 +5652,7 @@ projects:
       operates on the BNB Smart Chain (BEP20) platform. CryptoBlades Kingdoms has a
       current supply of 1,000,000,000 with 0 in circulation. The last known price of
       CryptoBlades Kingdoms..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: cto
@@ -5661,7 +5661,7 @@ projects:
     description: Cryptocurrency . Crypto has a current supply of 13,742,738.4040553.
       The last known price of Crypto is 0.00433539 USD and is up 0.00 over the last
       24 hours. More information can be found at http://tailflick.wix.com/official-crypto.
-    category: None
+    category: "others"
   - group: true
     group_id: aph
     name: APH - Aphroditecoin
@@ -5669,7 +5669,7 @@ projects:
     description: Aphelion is used to pay transaction fees on the Aphelion P2P Decentralized
       Exchange. There is a limited supply and all APH collected in transaction fees
       is redistributed back to APH holders.
-    category: None
+    category: "others"
   - group: true
     group_id: divx
     name: DIVX - Divi Exchange Token
@@ -5716,7 +5716,7 @@ projects:
       Fracton Protocol has a current supply of 100,000,000 with 0 in circulation. The
       last known price of Fracton Protocol is 3.49899459 USD and is up 0.65 over the
       last 24 hours. It..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: sugar
@@ -5742,7 +5742,7 @@ projects:
       of mining. Semux has a current supply of 18,432,369 with 12,712,343 in circulation.
       The last known price of Semux is 0.00060335 USD and is up 0.00 over the last 24
       hours. More..
-    category: None
+    category: "others"
   - group: true
     group_id: sa
     name: SA - Superalgos
@@ -5761,7 +5761,7 @@ projects:
       to buy and sell options that are accurately priced with the first market-based,
       skew adjusted pricing model. Lyra also quantifies the risks incurred by liquidity
       providers and..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: jsol
@@ -5779,7 +5779,7 @@ projects:
       (BEP20) platform. BOHR has a current supply of 0. The last known price of BOHR
       is 0.06715386 USD and is up 1.72 over the last 24 hours. It is currently trading
       on 8 active market(s)..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: arm
@@ -5828,7 +5828,7 @@ projects:
       infrastructure is the most scalable, secure & energy-efficient solution on the
       market thanks to the implementation of a new consensus : ARCH. ArchEthic smart-contracts
       expand..'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: aurora
@@ -5837,7 +5837,7 @@ projects:
     description: EVM built on the NEAR Protocol, delivering a turn-key solution for
       developers to operate their apps on an Ethereum-compatible, high-throughput, scalable
       and future-safe platform, with low transaction costs for their users.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: wpkt
@@ -5871,7 +5871,7 @@ projects:
     name: DEXG - Dextoken Governance
     homepage: https://github.com/flowchain
     description: Decentralized Token Swap Protocol with Speculative AMM.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: fra
@@ -5899,7 +5899,7 @@ projects:
       data in a privacy-preserving manner that aids compliance with GDPR and other privacy
       regulations. Integritee enables firms and dApps using its service to prove that
       all privacy-..
-    category: None
+    category: "others"
   - group: true
     group_id: dhx
     name: DHX - DataHighway
@@ -5917,7 +5917,7 @@ projects:
       Based on Cosmos-SDK, with a Tendermint core. The bridge is built through an ecosystem
       of real life businesses, creating value and pouring it back to the Ki ecosystem
       through..
-    category: None
+    category: "others"
     labels: ["cosmos"]
   - group: true
     group_id: btsg
@@ -5927,7 +5927,7 @@ projects:
       2017, to create a decentralized and trustless hub that interconnects the various
       market players. Our mission is to decentralize the music sector by simplifying
       the bureaucracy as..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: diko
@@ -5946,7 +5946,7 @@ projects:
       layer DeFi protocol, an ecosystem of applications can be built on top of Umee.
       The Umee Blockchain facilitates instant interoperability using the Tendermint
       Proof of Stake..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xuc
@@ -5956,7 +5956,7 @@ projects:
       from around the world. The team is on a mission to solve one of cryptos most prominent
       issues illiquidity. Most investors have experienced this first-hand: You find
       a digital..'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: lpl
@@ -5966,7 +5966,7 @@ projects:
       tools and services that benefit the Chainlink ecosystem. Our aims include lowering
       the barrier to entry to staking on Chainlink nodes, easing the amount of technical
       experience..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ain
@@ -5976,7 +5976,7 @@ projects:
       ecosystem of AI solutions. No single entity owns AI solutions on the network,
       but therere contributors, such as computing resource providers and contributors
       of the source code,..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: erp
@@ -5984,7 +5984,7 @@ projects:
     homepage: https://github.com/entropyfi
     description: Lossless prediction market providing user a safer platform to speculate
       the market.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: dtube
@@ -5992,7 +5992,7 @@ projects:
     homepage: https://github.com/dtube
     description: 'DTube Coin: a utility token for video, it enables people to earn rewards
       by voting, commenting, or promoting content by burning the token.'
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: sqt
@@ -6010,14 +6010,14 @@ projects:
       company based in Moscow. The company was launched in 2009. Today, it offers an
       investment marketplace, access to multiple exchanges, and online financial education
       materials.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: raid
     name: RAID - Ancient Raid
     homepage: https://github.com/raid-guild
     description: Virtual universe of fantasy heroes for Play-To-Earn (P2E) NFT gaming.
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: xtt-b20
@@ -6027,7 +6027,7 @@ projects:
       blockchain, but also the ability to decentralise artificial intelligence and bot
       computing. Therefore a powerful blockchain that will address the issues of speed,
       high..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: alias
@@ -6045,7 +6045,7 @@ projects:
     description: Decentralised Identity & Access Management Security solution that is
       simple to use and stores user data in a manner that is ONLY accessible by the
       owner and its intended recipients.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cheq
@@ -6055,7 +6055,7 @@ projects:
       NETWORKs solution enables new business models, where verifiable credentials are
       exchanged in a trusted, reusable, safer, and cheaper way. Were making it easier
       to create authentic..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: aart
@@ -6083,7 +6083,7 @@ projects:
       holders stake on proposals using Conviction Voting to determine how issuance is
       distributed. By supporting proposals which increase the value of Honey, a positive
       feedback loop..
-    category: None
+    category: "others"
   - group: true
     group_id: dxc
     name: DXC - Dex-Trade Coin
@@ -6092,7 +6092,7 @@ projects:
       ecosystem. This makes its rate stable with growth dynamics The task of the Dex-Trade
       Coin is to link all the services and services of the crypto platform into a single
       financial..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: exor
@@ -6134,7 +6134,7 @@ projects:
     homepage: https://github.com/windingtree
     description: Blockchain-based decentralized open-source travel distribution platform.
       We make travel cheaper for the end user, while making it more profitable for suppliers.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: zp
@@ -6144,7 +6144,7 @@ projects:
       of mining. Zen Protocol has a current supply of 26,631,450 with 22,636,450 in
       circulation. The last known price of Zen Protocol is 0.03945268 USD and is up
       0.54 over the last 24..
-    category: None
+    category: "others"
   - group: true
     group_id: jse
     name: JSE - JSECOIN
@@ -6180,7 +6180,7 @@ projects:
       tokens are sent by Guardas smart-contract to those who stake their ETH to Guarda
       ETH staking pool. Users will receive GETH in a 1:1 ratio to ETH for their staked
       ETH and as..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: wrkz
@@ -6198,7 +6198,7 @@ projects:
       of mining. Hydraledger has a current supply of 276,275,188.56 with 0 in circulation.
       The last known price of Hydraledger is 0.00078862 USD and is up 0.00 over the
       last 24 hours...
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: wfct
@@ -6242,7 +6242,7 @@ projects:
       (BEP20) platform. PantherSwap has a current supply of 0. The last known price
       of PantherSwap is 0.01023008 USD and is up 35.02 over the last 24 hours. More
       information can be found..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: nuum
@@ -6252,7 +6252,7 @@ projects:
       ecosystem for user-created metaverses, games, and dApps built on Polkadot. Community
       owners, influencers, KOLs, and individuals can launch their own metaverses for
       their members,..
-    category: None
+    category: "others"
   - group: true
     group_id: skyward
     name: SKYWARD - Skyward Finance
@@ -6261,7 +6261,7 @@ projects:
       launch their tokens without any liquidity with the best price discovery mechanism
       thats resistant to bots and sybil attacks. Skyward Finances mission is to enable
       fair token..
-    category: None
+    category: "others"
   - group: true
     group_id: tryv
     name: TRYV - Tryvium
@@ -6269,7 +6269,7 @@ projects:
     description: Modern booking platform that offers 1.5M accommodations in over 90.000
       destinations all around the globe. The technology incorporates the use of blockchains
       along with smart contracts systems to deliver real-world solutions to the industry..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: sqd
@@ -6304,7 +6304,7 @@ projects:
     homepage: https://github.com/manta-network
     description: Plug-and-play privacy-preservation protocol built to service the entire
       DeFi stack.
-    category: None
+    category: "others"
   - group: true
     group_id: eul
     name: EUL - Euler
@@ -6313,7 +6313,7 @@ projects:
       of any financial system. In the world of traditional finance, this process is
       typically facilitated by trusted and permissioned third-parties such as banks,
       who connect people..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: qort
@@ -6341,7 +6341,7 @@ projects:
       optimized for trading pegged value crypto assets with minimal slippage. Saddle
       enables cheap, efficient, swift, and low-slippage swaps for traders and high-yield
       pools for LPs...
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: alph
@@ -6378,7 +6378,7 @@ projects:
       token that lets holders to decide how the Hummingbot codebase changes and to govern
       the Hummingbot Foundation. Hummingbot Foundation is a not-for-profit foundation
       that..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: kse
@@ -6422,7 +6422,7 @@ projects:
       network optimized for data operations. Cherry serves as a purpose-specific infrastructure
       for decentralized applications handling data. Built on Substrate, it implements
       state-..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: cnp
@@ -6436,7 +6436,7 @@ projects:
     homepage: https://github.com/vcashorg
     description: VoidCash provides transaction privacy on the blockchain by eliminating
       the on-chain link between the recipient and destination address.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: oac
@@ -6506,7 +6506,7 @@ projects:
       decentralised communities and interact with 100% real people worldwide. It is
       the next-generation social media platform built on the blockchain that provides
       a trusted and open..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: aolb
@@ -6525,7 +6525,7 @@ projects:
       claims about changes in the state of the world. Which are the basis for impact
       creators to mint non-fungible (NFT) Impact Tokens.Sustainable Decentralised Finance
       (Sustainable..
-    category: None
+    category: "others"
     labels: ["cosmos"]
   - group: true
     group_id: joystream
@@ -6549,7 +6549,7 @@ projects:
       and receive messages between blockchain addresses & accounts through a simple,
       email-like interface. Mailchain makes it possible to easily send and receive rich-media
       HTML..
-    category: None
+    category: "others"
   - group: true
     group_id: ldxg
     name: LDXG - LondonCoinGold
@@ -6574,7 +6574,7 @@ projects:
       your goals, for athletes we all know that very well. Shenanigan encompasses what
       it means to push yourself while also having those around you to elevate you to
       that next level. Join..
-    category: None
+    category: "others"
   - group: true
     group_id: ccd
     name: CCD - Concordium
@@ -6638,7 +6638,7 @@ projects:
       creators for participating. By NFT people, for NFT people. This is who we are.
       Part of being community-first means that LooksRare rewards, empowers, and gives
       back to the..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cvc
@@ -6658,7 +6658,7 @@ projects:
       network which powers decentralised applications (DApps) and the crypto currency
       CENNZ and CPAY. Its a user-first dapp platform which makes blockchain based services
       accessible for..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: fidu
@@ -6675,7 +6675,7 @@ projects:
       for the ShapeShift DAO, token holders can vote on proposals relating to the operation
       and treasury of the DAO. The token supports and provides utility for a borderless,
       cross-..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cqt
@@ -6711,7 +6711,7 @@ projects:
     homepage: https://github.com/naturalselectionlabs
     description: Next-generation feed protocol that powers decentralized social, content,
       and e-commerce applications.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: op
@@ -6721,7 +6721,7 @@ projects:
       The Optimism Collective is a large-scale experiment in digital democratic governance,
       built to drive rapid and sustainable growth of a decentralized ecosystem, and
       stewarded..
-    category: None
+    category: "others"
   - group: true
     group_id: dxd
     name: DXD - DXdao
@@ -6749,7 +6749,7 @@ projects:
       Ooki Protocol has a current supply of 4,777,132,702.42905 with 4,402,359,458.942125
       in circulation. The last known price of Ooki Protocol is 0.0046228 USD and is
       up 1.26 over the..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: safe
@@ -6768,7 +6768,7 @@ projects:
       blockchain activity. Forta is a decentralized, community-based monitoring network
       to detect threats and anomalies on DeFi, NFT, governance, bridges and other Web3
       systems in real-..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: dsm
@@ -6777,7 +6777,7 @@ projects:
     description: Native token on the Desmos blockchain. Built with Cosmos SDK, Desmos
       serves as the backbone to empower the development of user-centric decentralized
       social networks in the metaverse.
-    category: None
+    category: "others"
     labels: ["cosmos"]
   - group: true
     group_id: btcz
@@ -6794,7 +6794,7 @@ projects:
       data online via a secure browser/browser extension and suite of dFintech tools.
       Decentrs data-as-value paradigm means users see a correlated decrease in the cost
       of products and..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: gem
@@ -6839,7 +6839,7 @@ projects:
       Ethereum Blockchain. Fast, convenient and secure. The Rigel Protocol will allow
       users to have full control of their funds while using any of the platform products.
       Smart Swapping,..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: cml
@@ -6858,7 +6858,7 @@ projects:
       BNB chains. OpenLeverage integrates with existing DEXs such as Uniswap, PancakeSwap,
       etc. and allows users to trade long-tail assets with leverage. Traders can add
       any token pair..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: kas
@@ -6868,7 +6868,7 @@ projects:
       Unlike traditional blockchains, GHOSTDAG does not orphan blocks created in parallel,
       rather allows them to coexist and orders them in consensus. Whereby our blockchain
       is actually..
-    category: None
+    category: "others"
   - group: true
     group_id: space
     name: SPACE - Space Token
@@ -6876,7 +6876,7 @@ projects:
     description: Worlds first NFT pixel art co-creation canvas where anyone can tokenize
       and trade pixels under Harberger Tax and Universal Basic Income (UBI). It is large-scale
       blockchain experiment that brings together NFT pixel art, Radical Markets principles,..
-    category: None
+    category: "others"
     labels: ["bsc", "matic"]
   - group: true
     group_id: psy
@@ -6893,7 +6893,7 @@ projects:
     name: OSQTH - Opyn Squeeth
     homepage: https://github.com/opynfinance
     description: Opyn is building DeFi-native derivatives and options infrastructure.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: pica
@@ -6903,7 +6903,7 @@ projects:
       ecosystem around the Composable and Picasso parachains. Built on the Kusama network,
       the Picasso Parachain offers enhanced interoperability, customisation, and security
       over..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: temp
@@ -6911,7 +6911,7 @@ projects:
     homepage: https://github.com/tempus-finance
     description: Tempus is building the most important blocks of DeFi and Web3 in a
       way thats scalable and accessible to all.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: bean
@@ -6955,7 +6955,7 @@ projects:
       market strategies, and expanding the utility of the Web3 and DeFi ecosystem by
       building custom investment products and partnering with growing projects that
       lay foundations for..
-    category: None
+    category: "others"
     labels: ["avax"]
   - group: true
     group_id: bend
@@ -6984,7 +6984,7 @@ projects:
       Its mission is to research, launch, and fund initiatives, products and services
       that are essential to a thriving cloud nation. The $NATION token will serve as
       the gateway to..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: hop
@@ -6992,7 +6992,7 @@ projects:
     homepage: https://github.com/hop-protocol
     description: Protocol for sending tokens across rollups and their shared layer-1
       network in a quick and trustless manner.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: vs
@@ -7002,7 +7002,7 @@ projects:
       the number of people in the community continues to grow and ecological applications
       continue to increase. Vision also has a complete inflation and deflation mechanism
       to..
-    category: None
+    category: "others"
     labels: ["eth", "bsc"]
   - group: true
     group_id: shd
@@ -7047,7 +7047,7 @@ projects:
       to deposit ERC-20, ERC-721, and ERC-1155 tokens into NFTs. A scarce NFT (e.g.
       Art, Collectible, Virtual Real Estate, In-Game Item, etc.) can now be transformed
       into a basket..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: honk
@@ -7057,7 +7057,7 @@ projects:
       as a parody of an ordered alternate reality, reflecting how deranged our culture
       has become. Therefore, the most effective way of turning things around is to fight
       the economic..
-    category: None
+    category: "others"
   - group: true
     group_id: skt
     name: SKT - Sukhavati Network
@@ -7066,7 +7066,7 @@ projects:
       is to inspire and incentivize improvements to the distributed storage ecosystem
       and expand a wide range of application scenarios for the implementation of the
       Web3.0 vision.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: wrt
@@ -7085,7 +7085,7 @@ projects:
       Lottery DAPP NFT MARKETPLACE & STAKING Deflationary Token Followed by John Cena
       on twitter All utilities live before launch. Missed shiba ? No problem If Shiba
       was animal with so..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: oil
@@ -7095,7 +7095,7 @@ projects:
       has a current supply of 0. The last known price of Petroleum OIL is 0.83780503
       USD and is down -17.21 over the last 24 hours. It is currently trading on 5 active
       market(s) with..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: stnear
@@ -7105,7 +7105,7 @@ projects:
       a current supply of 0. The last known price of Staked NEAR is 2.93663251 USD and
       is up 19.27 over the last 24 hours. It is currently trading on 10 active market(s)
       with $380.64..
-    category: None
+    category: "others"
   - group: true
     group_id: bog
     name: BOG - Bogged Finance
@@ -7114,7 +7114,7 @@ projects:
       all powered by $BOG. BogTools is a suite of tools that for DeFi. The projects
       cornerstone, bogged.finance; aims to bring in Centralized Exchange (CEX) features
       for DeFi users. With..'
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: gph
@@ -7146,7 +7146,7 @@ projects:
     name: SEED - MetaGame
     homepage: https://github.com/metafam
     description: Community currency for MetaGame.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: xid
@@ -7156,7 +7156,7 @@ projects:
       generate XID through the process of mining. International Diamond has a current
       supply of 0. The last known price of International Diamond is 0.00543304 USD and
       is up 0.00 over the..
-    category: None
+    category: "others"
   - group: true
     group_id: lq
     name: LQ - Liqwid Finance
@@ -7165,7 +7165,7 @@ projects:
       on supplied assets and borrowing Cardano native assets. Users of the protocol
       can interact with money markets implemented as a set of pooled liquidity smart
       contracts. Users..
-    category: None
+    category: "others"
   - group: true
     group_id: zksync
     name: ZKSYNC - zkSync Coin
@@ -7182,7 +7182,7 @@ projects:
       providers. Lido lets users earn MATIC staking rewards without needing to maintain
       infrastructure and enables them to trade staked positions, as well as participate
       in on-chain..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: celestia
@@ -7254,7 +7254,7 @@ projects:
       participate in the advancement of technology. The ecosystem puts an end to the
       Rental Web by providing people with the infrastructure to own it, democratize
       access to cutting edge..'
-    category: None
+    category: "others"
   - group: true
     group_id: w3g
     name: W3G
@@ -7270,7 +7270,7 @@ projects:
       HASH Token has a current supply of 1,000,000,000 with 0 in circulation. The last
       known price of HASH Token is 0.00137636 USD and is down -3.85 over the last 24
       hours. It is..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: syn
@@ -7280,7 +7280,7 @@ projects:
       blockchains. By providing decentralized, permissionless transactions between any
       L1, sidechain, or L2 ecosystem, Synapse powers integral blockchain activities
       such as asset..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: dodo
@@ -7300,7 +7300,7 @@ projects:
       enable a fair, open and rewarding gaming ecosystem no matter what country or background
       users are from. Anyone whether you are a player, business or influencer can run
       competitions..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: kuji
@@ -7345,14 +7345,14 @@ projects:
       of mining. CrypticCoin has a current supply of 4,249,990,119.5 with 2,549,994,071.7
       in circulation. The last known price of CrypticCoin is 0 USD and is up 0.00 over
       the last 24..
-    category: None
+    category: "others"
   - group: true
     group_id: nabox
     name: NABOX
     homepage: https://github.com/naboxwallet
     description: Cross-Chain DeFi Wallet with Decentralized Identifier built for Web
       3.0.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ldoge
@@ -7385,7 +7385,7 @@ projects:
     description: Optimistic cross-chain bridge secured by UMAs optimistic oracle. It
       is optimized for capital efficiency with a single liquidity pool, a competitive
       relayer landscape, and a no-slippage fee model.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: ist
@@ -7401,7 +7401,7 @@ projects:
       native token of the ApeX protocol, which facilitates the creation of perpetual
       swap markets for any token pair. - Key features of the ApeX protocol include:
       - Permissionless..'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: code
@@ -7410,7 +7410,7 @@ projects:
     description: Cryptocurrency and operates on the Ethereum platform. CODE has a current
       supply of 10,000,000 with 0 in circulation. The last known price of CODE is 0.1764058
       USD and is down -4.98 over the last 24 hours. It is currently trading on 3 active..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: arb
@@ -7419,7 +7419,7 @@ projects:
     description: Decentralized arbitrage protocol. It is designed to conduct arbitrage
       and capture profits across the Solana ecosystem to buyback and distribute ARB,
       the protocols native token, which is then redistributed to ARB stakers.
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: xen
@@ -7429,7 +7429,7 @@ projects:
       principles of crypto like decentralization, self-custody, transparency, and trust
       through consensus. The XEN smart contract is immutable, it has no admin keys,
       and its open source.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: dpx
@@ -7454,7 +7454,7 @@ projects:
     name: MUTE
     homepage: https://github.com/muteio
     description: 'Mute Switch: Coming Soon.'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: cmk
@@ -7533,7 +7533,7 @@ projects:
       from the Dogira Studios team, featuring a fully tokenized economy where everything
       from your in-game characters to quest rewards are fully on-chain, and tradable
       on popular..
-    category: None
+    category: "others"
     labels: ["eth", "matic"]
   - group: true
     group_id: xdao
@@ -7543,7 +7543,7 @@ projects:
       for crypto mass adoption by providing the tools for groups to control mutual treasury,
       build communities and invest in DeFi. In short, XDAO is a fully customizable DAO
       builder for..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: mntl
@@ -7562,7 +7562,7 @@ projects:
       with the goal of organizing content creators into a DAO format. The goal was to
       create an opportunity for marketing content creators to have a place to monetize
       their platforms..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: kwenta
@@ -7570,7 +7570,7 @@ projects:
     homepage: https://github.com/kwenta
     description: Decentralized derivatives trading platform, live on Optimism, offering
       real-world and on-chain synthetic assets using the power of the Synthetix protocol.
-    category: None
+    category: "others"
   - group: true
     group_id: rail
     name: RAIL - Railgun
@@ -7579,7 +7579,7 @@ projects:
       any bridge or layer-2, RAILGUN is a smart contract system that gives zk-SNARK
       privacy to any transaction or smart contract interaction on Ethereum. Using Railgun
       means users can be..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: war
@@ -7589,7 +7589,7 @@ projects:
       the DeFi ecosystem. Thanks to it, even native Ethereum users and developers that
       have no experience with perpetual data storage and Web3 applications can bring
       wAR from Ethereum to..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: tur
@@ -7626,7 +7626,7 @@ projects:
       change the way token holders become Stakeholders. By releasing an innovative holding
       system which includes a positive rebase formula, Titano is creating a new type
       of..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: tetu
@@ -7654,7 +7654,7 @@ projects:
     description: The first liquid staking derivative on Solana to include MEV rewards.
       Tracks the price of SOL while accruing staking and MEV rewards. Yield is accrued
       in the price so it will steadily appreciate vs. SOL.
-    category: None
+    category: "others"
     labels: ["sol"]
   - group: true
     group_id: zug
@@ -7692,7 +7692,7 @@ projects:
       is dedicated to themed Trolls & Memes NFTs , bringing talented NFT Artists to
       compete in order to create the best NFT Troll /Meme for the chosen ( Guest ) and
       win big prizes for the..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: npm
@@ -7799,7 +7799,7 @@ projects:
       and L2 Polygon Blockchain Gaming. Lilith Swaps main token LLTH is the primary
       means of exchange within this ecosystem. Lilith Swap will host P2E Parlor games,
       ERC20 Staking..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: stx
@@ -7817,7 +7817,7 @@ projects:
     description: Web3 blockchain infrastructure protocol that enables developers to
       build applications with ease. Clients can receive discounts and pay for fees with
       Onyxcoin (XCN) as well as participate in Onyx DAO governance through XCN staking.
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: boba
@@ -7857,7 +7857,7 @@ projects:
       place and then use it across various DeFi protocols and platforms in a composable
       way. The protocol has two sides to it: passive liquidity providers who earn higher
       APY by..'
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: munt
@@ -7875,7 +7875,7 @@ projects:
     description: We create professional ANIME artwork & NFTs. ANIME Token is a premium
       BSC cryptocurrency for hardcore anime-fans. Collect limited ERC1155 Waifu trading
       cards! Only 69.000.000 ANI in Supply.
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: canto
@@ -7885,7 +7885,7 @@ projects:
       exist as Free Public Infrastructure (FPI). Having observed the growth of the DeFi
       space, three core primitives have emerged to anchor any healthy DeFi ecosystem:
       decentralized..'
-    category: None
+    category: "others"
   - group: true
     group_id: flr
     name: FLR - Flare Network
@@ -7903,7 +7903,7 @@ projects:
       trade of NFTs and increase the valuation of NFTs. LeisureMetaverse operates its
       own blockchain, but the LM token in LeisureMetaverse and the ERC20 LM token on
       Ethereum are..
-    category: None
+    category: "others"
     labels: ["eth"]
   - group: true
     group_id: bni
@@ -7913,7 +7913,7 @@ projects:
       It is compatible with smart contracts and supports high- performance transactions.
       The endogenous token of Bitindi is $BNI and it adopts the BPoS consensus mechanism.
       Bitindi..
-    category: None
+    category: "others"
     labels: ["bsc"]
   - group: true
     group_id: xx
@@ -7949,7 +7949,7 @@ projects:
       (BEP20) platform. ExzoCoin 2.0 has a current supply of 20,000,000,000 with 0 in
       circulation. The last known price of ExzoCoin 2.0 is 0.00000203 USD and is up
       28.43 over the last 24..
-    category: None
+    category: "others"
     labels: ["bsc"]
 
   # Projects
