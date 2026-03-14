@@ -18330,3 +18330,6 @@ projects:
   - name: ExzoCoin
     github_id: ExzoNetwork/ExzoCoin
     group_id: exzo
+  - name: x402-proxy
+    github_id: cascade-protocol/x402-proxy
+    group_id: usdc
