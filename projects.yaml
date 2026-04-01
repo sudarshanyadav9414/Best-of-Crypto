@@ -18332,6 +18332,7 @@ projects:
     group_id: exzo
 
   - name: PredScope
+    github_id: nickolos83/predscope
     homepage: "https://predscope.com"
     resource: True
     category: defi
