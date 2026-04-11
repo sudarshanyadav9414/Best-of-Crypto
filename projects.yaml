@@ -136,6 +136,15 @@ projects:
       last 24 hours. It is..
     category: defi
     labels: ["eth"]
+    - group: true
+    group_id: mrc
+    name: MRC - MRC GlobalPay
+    homepage: https://mrcglobalpay.com
+    description: A non-custodial cross-border settlement protocol enabling automated 
+      asset swaps and machine-readable commerce rails for Canadian MSBs and international 
+      trade.
+    category: defi
+    labels: ["eth"] # Assuming Ethereum/EVM-compatible deployment for settlement
   - group: true
     group_id: sol
     name: SOL - Solana
