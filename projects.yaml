@@ -18330,3 +18330,8 @@ projects:
   - name: ExzoCoin
     github_id: ExzoNetwork/ExzoCoin
     group_id: exzo
+  - name: DeepAlpha
+    github_id: stefanoviana/deepalpha
+    pypi_id: deepalpha
+    description: AI crypto trading bot with 70.9% walk-forward validated accuracy. XGBoost + LightGBM ensemble.
+    group_id: others
