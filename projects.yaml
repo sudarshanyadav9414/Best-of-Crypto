@@ -18335,3 +18335,8 @@ projects:
     pypi_id: deepalpha
     description: AI crypto trading bot with 70.9% walk-forward validated accuracy. XGBoost + LightGBM ensemble.
     group_id: others
+
+- name: DeepAlpha
+  github_id: stefanoviana/deepalpha
+  category: "defi"
+  description: "AI-powered crypto trading bot with 3-model ML ensemble, 12 exchanges, grid trading, DCA with safety orders."
