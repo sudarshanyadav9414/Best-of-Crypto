@@ -18330,3 +18330,6 @@ projects:
   - name: ExzoCoin
     github_id: ExzoNetwork/ExzoCoin
     group_id: exzo
+  - name: CoinPing
+    github_id: SeigeC/coinping-bot
+    category: Others
